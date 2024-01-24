@@ -6,7 +6,7 @@ All settings/properties for the project are defined in the `src/main/resources/a
 |--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|---------------|
 | application.title                          | Application title. Used in navigation and other branding locations.                                                                         | Easy Exchange |
 | application.admin-auto-create.enable       | Specifies whether or not to automatically create a new admin user when a user logs in that does not have an admin account.                  | false         |
-| application.admin-auto-create.default-role | The role to assign to automatically created users if application.admin-auto-create.enable is true. See the [roles page](https://github.com/samgerstner/easy-exchange/wiki/roles) for more details. | Administrator |
+| application.admin-auto-create.default-role | The role to assign to automatically created users if application.admin-auto-create.enable is true. See the [roles page](https://github.com/samgerstner/easy-exchange/wiki/Application-Roles) for more details. | Administrator |
 | application.admin-auto-create.enable-api   | Specifies if automatically created users will be granted API access when application.admin-auto-create.enable is true.                      | false         |
 
 
